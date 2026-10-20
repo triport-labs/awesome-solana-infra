@@ -1,0 +1,249 @@
+{
+  "checkedAt": "2026-10-20T13:48:00.497Z",
+  "cutoff": "2025-04-20T13:48:00.497Z",
+  "authenticated": false,
+  "requests": 56,
+  "budget": 60,
+  "documentedProjects": {
+    "Grafana": "grafana/grafana",
+    "Prometheus": "prometheus/prometheus",
+    "Solana Playground": "solana-playground/solana-playground",
+    "Solana Rust Client": "anza-xyz/agave"
+  },
+  "results": [
+    {
+      "repo": "LiteSVM/litesvm",
+      "archived": false,
+      "disabled": false,
+      "defaultBranch": "master",
+      "committedAt": "2026-10-20T09:12:20Z",
+      "sha": "3313d226ed957733e47444d77bc9ef2c3ef8f970",
+      "ok": true
+    },
+    {
+      "repo": "anza-xyz/agave",
+      "archived": false,
+      "disabled": false,
+      "defaultBranch": "master",
+      "committedAt": "2026-10-20T13:06:34Z",
+      "sha": "c1bc2bc1152223f1b331cf31295dde2128fe2d9b",
+      "ok": true
+    },
+    {
+      "repo": "anza-xyz/kit",
+      "archived": false,
+      "disabled": false,
+      "defaultBranch": "main",
+      "committedAt": "2026-10-20T00:09:58Z",
+      "sha": "22ef1823c6f2d6569504204835e45b619aa636d5",
+      "ok": true
+    },
+    {
+      "repo": "anza-xyz/mollusk",
+      "archived": false,
+      "disabled": false,
+      "defaultBranch": "main",
+      "committedAt": "2026-10-20T04:48:37Z",
+      "sha": "fe698ca10c32175846f7a7773dde611077b165ca",
+      "ok": true
+    },
+    {
+      "repo": "anza-xyz/pinocchio",
+      "archived": false,
+      "disabled": false,
+      "defaultBranch": "main",
+      "committedAt": "2026-10-16T19:46:03Z",
+      "sha": "be9afaecec73c5c3d002846f1cf4ced7434f3b32",
+      "ok": true
+    },
+    {
+      "repo": "anza-xyz/solana-sdk",
+      "archived": false,
+      "disabled": false,
+      "defaultBranch": "master",
+      "committedAt": "2026-10-20T11:14:40Z",
+      "sha": "46a8f2ff9f5b9940d3e84fe69808d834d494f87b",
+      "ok": true
+    },
+    {
+      "repo": "codama-idl/codama",
+      "archived": false,
+      "disabled": false,
+      "defaultBranch": "1.x",
+      "committedAt": "2026-10-20T08:11:46Z",
+      "sha": "a5c94b754998994b8d840f3414d7e2ac03f7b59b",
+      "ok": true
+    },
+    {
+      "repo": "firedancer-io/firedancer",
+      "archived": false,
+      "disabled": false,
+      "defaultBranch": "main",
+      "committedAt": "2026-10-20T10:44:12Z",
+      "sha": "694cf513a325d5254cdd52f6fd2c7fc4db56e527",
+      "ok": true
+    },
+    {
+      "repo": "gillsdk/gill",
+      "archived": false,
+      "disabled": false,
+      "defaultBranch": "master",
+      "committedAt": "2026-03-14T22:03:20Z",
+      "sha": "45acd737726f29e7871a0c77ef548a0545ad2815",
+      "ok": true
+    },
+    {
+      "repo": "grafana/grafana",
+      "archived": false,
+      "disabled": false,
+      "defaultBranch": "main",
+      "committedAt": "2026-10-20T13:42:58Z",
+      "sha": "993782cdb6bf3c9c7ec8bc0e71a2da798b9d5ddd",
+      "ok": true
+    },
+    {
+      "repo": "jito-foundation/jito-solana",
+      "archived": false,
+      "disabled": false,
+      "defaultBranch": "master",
+      "committedAt": "2026-10-19T21:53:12Z",
+      "sha": "a662409f15d247519d59652e54314a91fe4caacc",
+      "ok": true
+    },
+    {
+      "repo": "jito-labs/jito-ts",
+      "archived": false,
+      "disabled": false,
+      "defaultBranch": "master",
+      "committedAt": "2025-09-10T22:15:54Z",
+      "sha": "77e94053c4293de71e100b8b42b592ad7d2e567d",
+      "ok": true
+    },
+    {
+      "repo": "kevinheavey/solders",
+      "archived": false,
+      "disabled": false,
+      "defaultBranch": "main",
+      "committedAt": "2026-09-08T22:33:40Z",
+      "sha": "405850d5b42e68a4b34be6b3ba58c9a2e5edfcc0",
+      "ok": true
+    },
+    {
+      "repo": "metaplex-foundation/umi",
+      "archived": false,
+      "disabled": false,
+      "defaultBranch": "main",
+      "committedAt": "2026-09-17T20:40:26Z",
+      "sha": "f0d999f38547740f7a51504e132043406cbd2504",
+      "ok": true
+    },
+    {
+      "repo": "michaelhly/solana-py",
+      "archived": false,
+      "disabled": false,
+      "defaultBranch": "master",
+      "committedAt": "2026-10-19T14:53:02Z",
+      "sha": "dc6ad8eb3de316c8976148586efc1eada13a0f20",
+      "ok": true
+    },
+    {
+      "repo": "otter-sec/anchor",
+      "archived": false,
+      "disabled": false,
+      "defaultBranch": "master",
+      "committedAt": "2026-10-20T13:12:19Z",
+      "sha": "0d36a0b9b257fb309fdec0fa7a8d963eab9479a8",
+      "ok": true
+    },
+    {
+      "repo": "prometheus/prometheus",
+      "archived": false,
+      "disabled": false,
+      "defaultBranch": "main",
+      "committedAt": "2026-10-20T13:04:44Z",
+      "sha": "b10b7dca65ca226ca7251016059e36179362b7ba",
+      "ok": true
+    },
+    {
+      "repo": "rpcpool/yellowstone-grpc",
+      "archived": false,
+      "disabled": false,
+      "defaultBranch": "master",
+      "committedAt": "2026-10-19T17:49:44Z",
+      "sha": "6cc3a99383414b6b84b1f51b91abf9766f355d18",
+      "ok": true
+    },
+    {
+      "repo": "solana-foundation/program-examples",
+      "archived": false,
+      "disabled": false,
+      "defaultBranch": "main",
+      "committedAt": "2026-09-28T18:48:17Z",
+      "sha": "de090195e4de698e150572c4f886c333323a64a5",
+      "ok": true
+    },
+    {
+      "repo": "solana-foundation/solana-go",
+      "archived": false,
+      "disabled": false,
+      "defaultBranch": "main",
+      "committedAt": "2026-10-09T20:23:52Z",
+      "sha": "4ab4b22e9aa1ac67da59a5c1d03a3b2efff80693",
+      "ok": true
+    },
+    {
+      "repo": "solana-foundation/solana-improvement-documents",
+      "archived": false,
+      "disabled": false,
+      "defaultBranch": "main",
+      "committedAt": "2026-10-20T04:46:02Z",
+      "sha": "749dc8635821383c5c259d616e337687707f3ef9",
+      "ok": true
+    },
+    {
+      "repo": "solana-foundation/solana-web3.js",
+      "archived": false,
+      "disabled": false,
+      "defaultBranch": "main",
+      "committedAt": "2026-10-19T19:54:09Z",
+      "sha": "3921a612f94cbaa9a9c76d9aaf97c7550584196b",
+      "ok": true
+    },
+    {
+      "repo": "solana-foundation/surfpool",
+      "archived": false,
+      "disabled": false,
+      "defaultBranch": "main",
+      "committedAt": "2026-10-20T01:38:02Z",
+      "sha": "2aee3805768da79da88b29f5fd47709644e1bfa1",
+      "ok": true
+    },
+    {
+      "repo": "solana-playground/solana-playground",
+      "archived": false,
+      "disabled": false,
+      "defaultBranch": "master",
+      "committedAt": "2026-10-20T08:00:59Z",
+      "sha": "0c6e200ee0fa127edbc4acd5a3655021b4226052",
+      "ok": true
+    },
+    {
+      "repo": "solana-program/token",
+      "archived": false,
+      "disabled": false,
+      "defaultBranch": "main",
+      "committedAt": "2026-10-16T11:35:12Z",
+      "sha": "31646dce3df0a03d468a14913f01b9fd3c3adad0",
+      "ok": true
+    },
+    {
+      "repo": "solana-program/token-2022",
+      "archived": false,
+      "disabled": false,
+      "defaultBranch": "main",
+      "committedAt": "2026-10-20T11:14:41Z",
+      "sha": "1f7b9c2a02fa674003ec3f060c865073107d7673",
+      "ok": true
+    }
+  ]
+}

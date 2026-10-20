@@ -1,0 +1,18 @@
+{
+  "name": "awesome-solana-infra",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Checks for a curated Solana infrastructure directory.",
+  "license": "MIT",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "lint": "npx --yes awesome-lint@2.3.0 README.md",
+    "lint:staging": "node scripts/lint-staging.mjs --staging",
+    "check:catalog": "node scripts/check-catalog.mjs",
+    "check:links": "node scripts/check-links.mjs",
+    "check:maintenance": "node scripts/check-maintenance.mjs",
+    "test": "npm run check:catalog && node --test scripts/check-links.test.mjs"
+  },
+  "devDependencies": { "awesome-lint": "2.3.0" }
+}

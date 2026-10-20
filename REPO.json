@@ -1,0 +1,6 @@
+{
+  "name": "awesome-solana-infra",
+  "description": "A curated directory of Solana RPC, streaming, transaction delivery, indexing, SDKs, validator operations, and developer tools.",
+  "homepage": "https://triport.io/docs",
+  "topics": ["awesome", "awesome-list", "solana", "rpc", "geyser", "yellowstone-grpc", "infrastructure", "validators", "developer-tools"]
+}
