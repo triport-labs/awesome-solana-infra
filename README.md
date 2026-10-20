@@ -190,4 +190,4 @@ Read [CONTRIBUTING.md](CONTRIBUTING.md) before proposing an addition, correction
 
 ## Footnotes
 
-[Website](https://triport.io) · [Docs](https://triport.io/docs) · [X](https://x.com/triport_io) · [Telegram](https://t.me/triport_dev) · [Email](mailto:sales@triport.io)
+[Website](https://triport.io) · [Docs](https://triport.io/docs) · [X](https://x.com/triport_io) · [Telegram](https://t.me/triport_sales) · [Email](mailto:sales@triport.io)
