@@ -30,13 +30,10 @@ Entries describe public capabilities, not endorsements or commercial relationshi
 - [Ankr](https://www.ankr.com/rpc/solana/) - Shared and dedicated Solana RPC access.
 - [Blockdaemon](https://docs.blockdaemon.com/docs/rpc-api) - Managed nodes and Solana infrastructure services.
 - [Chainstack](https://chainstack.com/build-better-with-solana/) - Managed Solana RPC nodes with deployment options.
-- [dRPC](https://drpc.org/chainlist/solana) - Solana RPC access through a multi-provider routing service.
-- [GetBlock](https://getblock.io/nodes/sol/) - Hosted Solana RPC nodes for application integration.
 - [Helius](https://www.helius.dev/docs/rpc/overview) - Solana RPC endpoints with additional developer APIs.
 - [NodeReal](https://nodereal.io/) - Managed RPC infrastructure with Solana support.
 - [NowNodes](https://nownodes.io/nodes/solana-sol) - Hosted Solana nodes and RPC access.
 - [OnFinality](https://onfinality.io/) - Managed node infrastructure and onchain API access.
-- [PublicNode](https://solana.publicnode.com/) - Public Solana RPC endpoints and connection information.
 - [QuickNode](https://www.quicknode.com/chains/sol) - Managed Solana RPC endpoints and developer services.
 - [Syndica](https://syndica.io/) - Solana RPC infrastructure and data services.
 - [Tatum](https://tatum.io/chain/solana) - Solana node access through a developer platform.
@@ -56,16 +53,16 @@ Entries describe public capabilities, not endorsements or commercial relationshi
 
 ## Shreds & Low-Latency Data
 
-- [bloXroute Solana Streams](https://docs.bloxroute.com/solana/trader-api) - Streaming and transaction interfaces for Solana trading applications.
 - [DoubleZero Edge](https://doublezero.xyz/edge) - Shred distribution service for consuming Solana block data.
 - [Helius Preprocessed Transactions](https://www.helius.dev/docs/shred-delivery/preprocessed-transactions) - Decoded transaction delivery before execution metadata is available.
 - [Helius Shred Delivery](https://www.helius.dev/shreds) - Raw Solana shred delivery for custom decoding pipelines.
 - [Shyft RabbitStream](https://shyft.to/solana-shreds-rabbitstream) - Shred-derived streams of Solana transactions for application ingestion.
 - [Solana Turbine](https://docs.anza.xyz/consensus/turbine-block-propagation/) - Technical explanation of Solana's block propagation protocol.
+- [Triport Firehose](https://triport.io/docs/streaming/sol-stream) - Unfiltered Solana transaction stream over WebSocket.
+- [Triport Shred stream](https://triport.io/docs/streaming/sol-preexec) - Filtered pre-execution Solana transactions decoded from shreds over WebSocket.
 
 ## Transaction Landing
 
-- [bloXroute Transaction Submission](https://docs.bloxroute.com/solana/trader-api/api-endpoints/core-endpoints) - Transaction submission API for Solana trading workflows.
 - [Compute Budget](https://solana.com/docs/core/fees) - Documentation of compute limits and prioritization fees.
 - [getRecentPrioritizationFees](https://solana.com/docs/rpc/http/getrecentprioritizationfees) - Standard RPC method for retrieving recent prioritization-fee samples.
 - [Helius Priority Fee API](https://www.helius.dev/docs/priority-fee-api) - Fee-estimation API for constructing Solana transactions.
