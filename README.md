@@ -1,4 +1,4 @@
-<p align="center"><img src="https://raw.githubusercontent.com/triport-labs/.github/main/profile/assets/banner-9-networks.png" alt="Triport" width="100%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/triport-labs/.github/main/profile/assets/banner-10-networks.png" alt="Triport" width="100%"></p>
 
 <!-- The required centered brand banner is also counted as a heading by awesome-lint 2.3.0. -->
 <!--lint ignore awesome-heading-->
