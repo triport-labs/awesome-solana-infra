@@ -125,6 +125,7 @@ Entries describe public capabilities, not endorsements or commercial relationshi
 - [Agave CLI Reference](https://docs.anza.xyz/cli) - Command-line documentation for managing accounts, stake, and cluster interactions.
 - [Firedancer](https://github.com/firedancer-io/firedancer) - Validator implementation with build and operator documentation.
 - [Firedancer Operator Guide](https://docs.firedancer.io/) - Installation, configuration, and operation guidance for Firedancer.
+- [Holosol Fastboot](https://github.com/staccDOTsol/holosol-iaas) - Open-source Solana validator snapshot fastboot helper and x402 v2 gateway for mainnet genesis and Range-resumable full and incremental snapshot streaming.
 - [Jito-Solana](https://github.com/jito-foundation/jito-solana) - Solana validator client integrating Jito's transaction-processing components.
 - [Solana Delegation Program](https://solana.org/delegation-program) - Foundation delegation-program information for validator operators.
 - [Stake Accounts](https://solana.com/docs/references/staking/stake-accounts) - Reference for stake-account state and delegation relationships.
