@@ -79,6 +79,7 @@ Entries describe public capabilities, not endorsements or commercial relationshi
 ## Indexers & Data APIs
 
 - [Allium](https://docs.allium.so/) - Blockchain datasets and query APIs with Solana coverage.
+- [Bitpont](https://www.bitpont.com/developers/api-reference/) - Read-only API for finding Solana liquidity pools by provider and token mint pair.
 - [Bitquery](https://docs.bitquery.io/docs/blockchain/Solana/) - GraphQL APIs for Solana transactions, tokens, and trading data.
 - [ChainStream](https://docs.chainstream.io/en/guides/getting-started/quickstart) - APIs for Solana token metadata and onchain data queries.
 - [Codex](https://docs.codex.io/) - Token and market-data APIs with Solana support.
